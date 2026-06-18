@@ -108,4 +108,5 @@ cc_library_static {
     ota_recovery_ramdisk_available: true,
     host_supported: true,
     name: "libxkbcommon",
+    visibility: ["//external/rust/android-crates-io/crates/xkbcommon"],
 }
