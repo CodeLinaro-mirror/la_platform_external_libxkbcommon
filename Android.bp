@@ -109,4 +109,5 @@ cc_library_static {
     host_supported: true,
     name: "libxkbcommon",
     visibility: ["//external/rust/android-crates-io/crates/xkbcommon"],
+    apex_available: ["com.android.virt"],
 }
